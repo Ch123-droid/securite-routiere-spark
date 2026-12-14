@@ -1,0 +1,11 @@
+data/lake/
+data/checkpoints/
+data/stream_input/
+outputs/
+frontend/node_modules/
+frontend/.next/
+__pycache__/
+.venv/
+spark-warehouse/
+metastore_db/
+derby.log

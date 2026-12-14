@@ -1,0 +1,7 @@
+pyspark>=3.5
+pandas<3
+openpyxl
+numpy
+scipy
+fastapi
+uvicorn[standard]
